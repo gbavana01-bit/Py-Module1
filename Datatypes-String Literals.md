@@ -1,4 +1,6 @@
 # Datatypes-Read and Print a String in Python
+Name: Bavana G
+Reg no: 26018123
 
 ## 🎯 Aim
 To write a Python program to read a string from the user and then print it.
@@ -14,7 +16,10 @@ men_stepped_on_the_moon=int(input())
 print(men_stepped_on_the_moon)
 ```
 ## Output
-<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/9dbd292a-5736-4618-b270-d9bcaf652fbe" />
+
+<img width="842" height="75" alt="image" src="https://github.com/user-attachments/assets/bc0cc467-78d9-44cb-aece-ecc58df4376f" />
+
+
 
 ## Result
 Successfully wrote a Python program to read a string from the user and then print it.
