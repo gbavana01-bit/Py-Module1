@@ -24,6 +24,7 @@ else:
 ```
 ## Output
 <img width="887" height="97" alt="image" src="https://github.com/user-attachments/assets/363b15f0-ea8e-4f9d-b412-6a6e0e0c0e8f" />
+
 <img width="917" height="81" alt="image" src="https://github.com/user-attachments/assets/9c1268e8-fb5b-4be6-8fa2-c66351461995" />
 
 
